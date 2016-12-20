@@ -1,4 +1,4 @@
-**1. [Overview](#Overview)**  
+**[1. Overview](#Overview)**  
 - [isNull](#API_isNull)
 - [isNil](#API_isNil)
 - [isUndefined](#API_isUndefined)
@@ -13,14 +13,14 @@
 - [isInteger](#API_isInteger)
 - [isFunction](#API_isFunction)
 
-**2. [Installation](#Installation)**  
+**[2. Installation](#Installation)**  
 
-**3. [Usage](#Usage)**  
+**[3. Usage](#Usage)**  
 
-**4. [APIs](#APIs)**  
+**[4. APIs](#APIs)**  
 * [.getOid()](#API_getOid)
 * [.getRid()](#API_getRid)
 * [.getOdef()](#API_getOdef)
 * [.getRdef()](#API_getRdef)
 
-**5. [Identifiers](#Identifiers)**  
+**[5. Identifiers](#Identifiers)**  
