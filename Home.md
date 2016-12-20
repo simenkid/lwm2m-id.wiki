@@ -55,12 +55,6 @@ var ridId = lwm2mid.getRid('sensorValue').value;        // 5700
 <a name="APIs"></a>
 ## 4. APIs
 
-* [.getOid()](#API_getOid)
-* [.getRid()](#API_getRid)
-* [.getOdef()](#API_getOdef)
-* [.getRdef()](#API_getRdef)
-
-********************************************
 <a name="API_getOid"></a>
 ### .getOid(oid)
 > Returns an item of the Object identifier.
