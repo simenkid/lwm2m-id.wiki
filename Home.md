@@ -1,22 +1,5 @@
-# lwm2m-id
-A dictionary of ip-based smart object(IPSO) identifiers defined by lwm2m spec.
-
-[![Travis branch](https://img.shields.io/travis/simenkid/lwm2m-id/master.svg?maxAge=2592000)](https://travis-ci.org/simenkid/lwm2m-id)
-[![npm](https://img.shields.io/npm/v/lwm2m-id.svg?maxAge=2592000)](https://www.npmjs.com/package/lwm2m-id)
-[![npm](https://img.shields.io/npm/l/lwm2m-id.svg?maxAge=2592000)](https://www.npmjs.com/package/lwm2m-id)
-
 <br />
-
-## Table of Contents
-
-1. [Overview](#Overiew)  
-2. [Installation](#Installation)  
-3. [Usage](#Usage)
-4. [APIs](#APIs)  
-6. [Table of Identifiers](#Identifiers) 
-
-<br />
-
+  
 <a name="Overiew"></a>  
 ## 1. Overview  
 
