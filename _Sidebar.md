@@ -1,16 +1,14 @@
-**[Overview](#Overview)**  
+**[1. Overview](#Overview)**
+**[2. Installation](#Installation)**  
+**[3. Usage](#Usage)**
   
-**[Installation](#Installation)**  
-  
-**[Usage](#Usage)**  
-  
-**[APIs](#APIs)**  
+**[4. APIs](#APIs)**  
 - [.getOid()](#API_getOid)
 - [.getRid()](#API_getRid)
 - [.getOdef()](#API_getOdef)
 - [.getRdef()](#API_getRdef)
 
-**[Identifiers](#Identifiers)**  
+**[5. Identifiers](#Identifiers)**  
 - [Object Ids](#OIDs)
 - [Reusable Resource Ids](#RRIDs)
 - [Specified Resource Ids](#SRIDs)
