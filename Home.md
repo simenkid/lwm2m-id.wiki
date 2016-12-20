@@ -197,6 +197,7 @@ lwm2mid.getRdef('xxxx', 1234);      // undefined
 <a name="Identifiers"></a>
 ## 5. Table of Identifiers
 
+<a name="OIDs"></a>
 * IPSO/OMA-LWM2M Object ids  
 
 |       Object Id       |      lwm2m-id Key        | Description/Object Name  |  
@@ -279,6 +280,7 @@ lwm2mid.getRdef('xxxx', 1234);      // undefined
 
 <br />
 
+<a name="RRIDs"></a>
 <a name="ResrcIdentifiers"></a>
 * IPSO/OMA-LWM2M unique Resource ids (this class of ids is reusable with Objects)  
 
@@ -348,6 +350,7 @@ lwm2mid.getRdef('xxxx', 1234);      // undefined
   
 <br />
 
+<a name="SRIDs"></a>
 * IPSO/OMA-LWM2M specified Resource ids (this class of ids is specified with Objects)  
 
     - oid = 'lwm2mSecurity' 
