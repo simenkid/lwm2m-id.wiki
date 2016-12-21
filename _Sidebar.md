@@ -8,7 +8,7 @@
 - [.getOdef()](#API_getOdef)
 - [.getRdef()](#API_getRdef)
 
-**[5. Identifiers](#Identifiers)**  
-- [Object Ids](#OIDs)
+**5. Identifiers**  
+- [[Object Ids]]
 - [Reusable Resource Ids](#RRIDs)
 - [Specified Resource Ids](#SRIDs)
