@@ -5,12 +5,13 @@
 
 **lwm2m-id** is a dictionary of identifiers defined by [OMA LightweightM2M(v1.0)](http://technical.openmobilealliance.org/Technical/technical-information/release-program/current-releases/oma-lightweightm2m-v1-0), IPSO SmartObject Guideline([Smart Objects Starter Pack1.0](http://www.ipso-alliance.org/smart-object-guidelines/) and [Smart Objects Expansion Pack](http://www.ipso-alliance.org/so-expansion-pack/)). Please visit their websites for more information.  
   
+<br />
 <a name="Installation"></a>
 ## 2. Installation
 
 > $ npm install lwm2m-id --save
   
-
+<br />
 <a name="Usage"></a>
 ## 3. Usage
 
@@ -52,6 +53,7 @@ var ridKey = lwm2mid.getRid(5700).key;                  // 'sensorValue'
 var ridId = lwm2mid.getRid('sensorValue').value;        // 5700
 ```
   
+<br />
 <a name="APIs"></a>
 ## 4. APIs
 
