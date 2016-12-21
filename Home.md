@@ -83,8 +83,9 @@ lwm2mid.getOid('9999');         // undefined
 lwm2mid.getOid(9999);           // undefined 
 ```
   
-********************************************
 <a name="API_getRid"></a>
+<br />
+********************************************
 ### .getRid([oid,] rid)
 > Returns an item of the Resource identifier.  
   
@@ -123,8 +124,9 @@ lwm2mid.getRid('5750');                        // { key: 'appType', value: 5750 
 
 ```
   
-********************************************
 <a name="API_getOdef"></a>
+<br />
+********************************************
 ### .getOdef(oid)
 > Returns the sepc. definitions of an Object.  
 
@@ -158,8 +160,9 @@ lwm2mid.getOdef('device');
 lwm2mid.getOdef('xxxx');            // undefined 
 ```
   
-********************************************
 <a name="API_getRdef"></a>
+<br />
+********************************************
 ### .getRdef(oid, rid)
 > Returns the definitions of a Resource specific to an Object.
 
