@@ -1,8 +1,4 @@
-<a name="Identifiers"></a>
-## 5. Table of Identifiers
-
-<a name="OIDs"></a>
-* IPSO/OMA-LWM2M Object ids  
+## IPSO/OMA-LWM2M Object ids  
 
 |       Object Id       |      lwm2m-id Key        | Description/Object Name  |  
 |:---------------------:|:------------------------:|:------------------------:|  
