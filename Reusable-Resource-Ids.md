@@ -1,6 +1,8 @@
 <br />
 
-## IPSO/OMA-LWM2M unique Resource ids (this class of ids is reusable with Objects)  
+## IPSO/OMA-LWM2M unique Resource ids  
+
+This class of ids is reusable with Objects.
 
 <br />
 
