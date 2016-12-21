@@ -10,5 +10,5 @@
 
 **5. Identifiers**  
 - [[Object Ids]]
-- [Reusable Resource Ids](#RRIDs)
+- [[Reusable Resource Ids]]
 - [Specified Resource Ids](#SRIDs)
