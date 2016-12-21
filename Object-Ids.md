@@ -1,4 +1,8 @@
+<br />
+
 ## IPSO/OMA-LWM2M Object ids  
+
+<br />
 
 |       Object Id       |      lwm2m-id Key        | Description/Object Name  |  
 |:---------------------:|:------------------------:|:------------------------:|  
