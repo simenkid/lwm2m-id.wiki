@@ -2,7 +2,7 @@
 
 **[[1. Overview | Home#Overview]]**  
 **[[2. Installation | Home#Installation]]**  
-**[[3. Usage | Home#Usage]**  
+**[[3. Usage | Home#Usage]]**  
   
 **4. APIs**  
 - [[.getOid() | Home#API_getOid]]
