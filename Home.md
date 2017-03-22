@@ -7,12 +7,14 @@
   
 <br />
 <a name="Installation"></a>
-## 2. Installation
+
+## 2. Installation  
 
 > $ npm install lwm2m-id --save
   
 <br />
 <a name="Usage"></a>
+
 ## 3. Usage
 
 **lwm2m-id** provides you with two getters, i.e. `getOid()` and `getRid()`,  to get the key-value pair of an Object and a Resource identifier. The getter returns an item which has properties of `'key'` and `'value'`, or returns `undefined` if not found. In the returned item, `item.key` is the idetifier in string and `item.value` is the identifier in number.  
@@ -55,6 +57,7 @@ var ridId = lwm2mid.getRid('sensorValue').value;        // 5700
   
 <br />
 <a name="APIs"></a>
+
 ## 4. APIs
 
 <a name="API_getOid"></a>
